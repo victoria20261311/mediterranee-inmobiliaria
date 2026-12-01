@@ -341,6 +341,48 @@ export default function NoticiasPage() {
             </div>
           </Link>
 
+          {/* Artículo 08 */}
+          <Link
+            href="/noticias/antes-de-alquilar-tu-propiedad"
+            className="group mt-8 block overflow-hidden rounded-3xl border border-[#DEDAD1] bg-[#FAF8F3] shadow-sm transition duration-300 hover:border-[#1300FF]/30 hover:shadow-xl"
+          >
+            <div className="grid md:grid-cols-2">
+              <div className="flex flex-col justify-center p-7 md:order-1 md:p-10 lg:p-12">
+                <p className="text-xs uppercase tracking-[0.2em] text-[#1300FF]">
+                  Guía para propietarios · Artículo 08
+                </p>
+
+                <h2 className="mt-5 text-2xl font-medium leading-snug transition-colors duration-300 group-hover:text-[#1300FF] md:text-3xl">
+                  Antes de alquilar tu propiedad: 7 aspectos que deberías tener en cuenta
+                </h2>
+
+                <p className="mt-4 leading-7 text-[#4E535B]">
+                  Conocé qué revisar antes de poner una propiedad en alquiler:
+                  precio, estado del inmueble, presentación, documentación,
+                  condiciones y selección del futuro inquilino.
+                </p>
+
+                <span className="mt-7 inline-flex w-fit items-center gap-3 border-b-2 border-[#1300FF] pb-2 text-sm font-semibold text-[#1300FF]">
+                  Leer artículo
+                  <span
+                    aria-hidden="true"
+                    className="transition-transform duration-300 group-hover:translate-x-2"
+                  >
+                    →
+                  </span>
+                </span>
+              </div>
+
+              <div className="relative min-h-[240px] overflow-hidden bg-[#E8E0D2] md:order-2 md:min-h-[360px]">
+                <img
+                  src="/noticias/1.png"
+                  alt="Consejos para preparar una propiedad antes de alquilarla"
+                  className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]"
+                />
+              </div>
+            </div>
+          </Link>
+
           {/* Cierre */}
           <div className="mt-12 border-t border-[#DEDAD1] pt-8">
             <p className="max-w-2xl text-base leading-7 text-[#4E535B]">
