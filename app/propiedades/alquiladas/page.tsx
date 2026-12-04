@@ -1,6 +1,7 @@
 
 import Image from "next/image";
 import { supabase } from "../../../lib/supabase";
+export const dynamic = "force-dynamic";
 
 const SUPABASE_STORAGE =
   "https://axrbawejnwyqmaqmplkk.supabase.co/storage/v1/object/public/propiedades";
