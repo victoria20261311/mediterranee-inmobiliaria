@@ -383,6 +383,48 @@ export default function NoticiasPage() {
             </div>
           </Link>
 
+          {/* Artículo 09 */}
+          <Link
+            href="/noticias/administrar-propiedad-en-alquiler"
+            className="group mt-8 block overflow-hidden rounded-3xl border border-[#DEDAD1] bg-[#FAF8F3] shadow-sm transition duration-300 hover:border-[#1300FF]/30 hover:shadow-xl"
+          >
+            <div className="grid md:grid-cols-2">
+              <div className="relative min-h-[240px] overflow-hidden bg-[#E8E0D2] md:min-h-[360px]">
+                <img
+                  src="/noticias/1.png"
+                  alt="Administración profesional de propiedades en alquiler"
+                  className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-[1.03]"
+                />
+              </div>
+
+              <div className="flex flex-col justify-center p-7 md:p-10 lg:p-12">
+                <p className="text-xs uppercase tracking-[0.2em] text-[#1300FF]">
+                  Guía para propietarios · Artículo 09
+                </p>
+
+                <h2 className="mt-5 text-2xl font-medium leading-snug transition-colors duration-300 group-hover:text-[#1300FF] md:text-3xl">
+                  Administrar una propiedad en alquiler: tranquilidad para el propietario
+                </h2>
+
+                <p className="mt-4 leading-7 text-[#4E535B]">
+                  Descubrí por qué una buena administración inmobiliaria
+                  puede ayudarte a cuidar tu propiedad, realizar el
+                  seguimiento del alquiler y gestionar con mayor tranquilidad.
+                </p>
+
+                <span className="mt-7 inline-flex w-fit items-center gap-3 border-b-2 border-[#1300FF] pb-2 text-sm font-semibold text-[#1300FF]">
+                  Leer artículo
+                  <span
+                    aria-hidden="true"
+                    className="transition-transform duration-300 group-hover:translate-x-2"
+                  >
+                    →
+                  </span>
+                </span>
+              </div>
+            </div>
+          </Link>
+
           {/* Cierre */}
           <div className="mt-12 border-t border-[#DEDAD1] pt-8">
             <p className="max-w-2xl text-base leading-7 text-[#4E535B]">
